@@ -2,7 +2,7 @@
 % Please edit documentation in R/download.r
 \name{asi_download}
 \alias{asi_download}
-\title{Download the Annual Survey of Industries database from GitHub (2015-16 to 2022-23)}
+\title{Download a maintainer-published Annual Survey of Industries database from GitHub (2015-16 to 2022-23)}
 \usage{
 asi_download(ver = NULL)
 }
@@ -11,7 +11,8 @@ asi_download(ver = NULL)
 versions at \url{https://github.com/rahulsh97/asi/releases}.}
 }
 \description{
-This function downloads the database from GitHub and creates a local database (DuckDB) with the data. These
+Only works if the maintainer has published a database release with redistribution rights.
+Otherwise build the database yourself with \code{\link[=asi_build]{asi_build()}}. This function downloads the database from GitHub and creates a local database (DuckDB) with the data. These
 datasets cannot be included in the package due to their size and CRAN file size limits.
 }
 \examples{
